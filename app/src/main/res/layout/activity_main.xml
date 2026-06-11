@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Генератор паролей"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvLengthLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Длина пароля: 12 (6-20)"/>
+
+        <SeekBar
+            android:id="@+id/sbLength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:min="6"
+            android:max="20"
+            android:progress="12"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvCountLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Количество паролей: 1 (1-15)"/>
+
+        <SeekBar
+            android:id="@+id/sbCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:min="1"
+            android:max="15"
+            android:progress="1"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Типы символов:"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <CheckBox
+            android:id="@+id/cbLower"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Строчные буквы (a-z)"
+            android:checked="true"/>
+
+        <CheckBox
+            android:id="@+id/cbUpper"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Заглавные буквы (A-Z)"
+            android:checked="true"/>
+
+        <CheckBox
+            android:id="@+id/cbDigits"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Цифры (0-9)"
+            android:checked="true"/>
+
+        <CheckBox
+            android:id="@+id/cbSpecial"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Специальные символы (!@#$%^*)"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnGenerate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Сгенерировать"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FF0000"
+            android:textStyle="bold"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvResultLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Результат:"
+            android:textStyle="bold"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/llPasswords"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </LinearLayout>
+</ScrollView>
